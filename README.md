@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="docs/logo.png" alt="AdCraft AI Logo" width="96" height="96" />
+  <img src="docs/logo.svg" alt="AdCraft AI Logo" width="96" height="96" />
   <h1>AdCraft AI</h1>
   <p>AI-powered marketing content studio for small businesses to generate Reel scripts, social captions, WhatsApp messages, and campaign strategies.</p>
 </div>
