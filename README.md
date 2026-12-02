@@ -84,7 +84,6 @@ Build & Run:
 Connect an Android device (API 24+) or start an emulator and click Run (Shift + F10).
 
 Project Structure
-Plaintext
 AdCraftAI/
 ├── app/
 │   └── src/main/
@@ -102,6 +101,7 @@ AdCraftAI/
 ├── .gitignore
 ├── local.properties.example
 └── README.md
+
 Limitations & Future Work
 API Key Security: In this client-side prototype, the Gemini API key is injected via local.properties at build time; moving API calls behind a lightweight backend proxy is planned for production deployment.
 
