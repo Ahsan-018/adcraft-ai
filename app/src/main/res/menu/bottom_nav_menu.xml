@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_tools"
+        android:icon="@drawable/ic_nav_studio"
+        android:title="AI Studio" />
+    <item
+        android:id="@+id/nav_chat"
+        android:icon="@drawable/ic_nav_strategy"
+        android:title="Strategy" />
+    <item
+        android:id="@+id/nav_saved"
+        android:icon="@drawable/ic_nav_vault"
+        android:title="Saved Vault" />
+</menu>

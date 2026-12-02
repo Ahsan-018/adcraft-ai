@@ -1,0 +1,7 @@
+<!-- bg_modern_switch_thumb.xml -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="oval">
+    <solid android:color="#FFFFFF" />
+    <size android:width="18dp" android:height="18dp" />
+    <stroke android:width="3dp" android:color="@android:color/transparent" />
+</shape>

@@ -1,0 +1,72 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+
+    <!-- 22% Rounded Square Container with #38B6FF -> #1E7BE6 Gradient -->
+    <path android:pathData="M22,0 L78,0 A22,22 0 0,1 100,22 L100,78 A22,22 0 0,1 78,100 L22,100 A22,22 0 0,1 0,78 L0,22 A22,22 0 0,1 22,0 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="100"
+                android:endY="100"
+                android:startX="0"
+                android:startY="0"
+                android:type="linear">
+                <item android:color="#38B6FF" android:offset="0.0" />
+                <item android:color="#1E7BE6" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Architectural Nib-Inspired 'A' -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M50,21 L75,76 L62.5,76 L50,47 L37.5,76 L25,76 Z" />
+
+    <!-- Nib Slit / Center Pill -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M50,54 A3.5,3.5 0 0,1 53.5,57.5 L53.5,64.5 A3.5,3.5 0 0,1 46.5,64.5 L46.5,57.5 A3.5,3.5 0 0,1 50,54 Z" />
+
+    <!-- Amber AI Sparkle -->
+    <path
+        android:fillColor="#FFA319"
+        android:pathData="M74,17 C74,23.5 76,25.5 82.5,25.5 C76,25.5 74,27.5 74,34 C74,27.5 72,25.5 65.5,25.5 C72,25.5 74,23.5 74,17 Z" />
+</vector>
+<!--<vector xmlns:android="http://schemas.android.com/apk/res/android"-->
+<!--    android:width="96dp"-->
+<!--    android:height="96dp"-->
+<!--    android:viewportWidth="96"-->
+<!--    android:viewportHeight="96">-->
+<!--    &lt;!&ndash; Rounded Indigo Squircle Background &ndash;&gt;-->
+<!--    <path-->
+<!--        android:fillColor="#4F46E5"-->
+<!--        android:pathData="M24,4 L72,4 C83.05,4 92,12.95 92,24 L92,72 C92,83.05 83.05,92 72,92 L24,92 C12.95,92 4,83.05 4,72 L4,24 C4,12.95 12.95,4 24,4 Z" />-->
+<!--    &lt;!&ndash; AI Robot Visor / Head Outline &ndash;&gt;-->
+<!--    <path-->
+<!--        android:fillColor="#FFFFFF"-->
+<!--        android:pathData="M30,34 L66,34 C70.4,34 74,37.6 74,42 L74,58 C74,62.4 70.4,66 66,66 L30,66 C25.6,66 22,62.4 22,58 L22,42 C22,37.6 25.6,34 30,34 Z" />-->
+<!--    &lt;!&ndash; Antenna &ndash;&gt;-->
+<!--    <path-->
+<!--        android:fillColor="#A5B4FC"-->
+<!--        android:pathData="M46,22 L50,22 L50,34 L46,34 Z" />-->
+<!--    <path-->
+<!--        android:fillColor="#FBBF24"-->
+<!--        android:pathData="M48,16 A5,5 0 1,1 47.99,16 Z" />-->
+<!--    &lt;!&ndash; Glowing Bot Eyes &ndash;&gt;-->
+<!--    <path-->
+<!--        android:fillColor="#4F46E5"-->
+<!--        android:pathData="M37,46 A4.5,4.5 0 1,1 36.99,46 Z" />-->
+<!--    <path-->
+<!--        android:fillColor="#4F46E5"-->
+<!--        android:pathData="M59,46 A4.5,4.5 0 1,1 58.99,46 Z" />-->
+<!--    &lt;!&ndash; Friendly Smile &ndash;&gt;-->
+<!--    <path-->
+<!--        android:strokeColor="#4F46E5"-->
+<!--        android:strokeWidth="3"-->
+<!--        android:strokeLineCap="round"-->
+<!--        android:fillColor="#00000000"-->
+<!--        android:pathData="M42,56 Q48,61 54,56" />-->
+<!--</vector>-->
