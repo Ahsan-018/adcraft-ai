@@ -77,13 +77,14 @@ Open the project folder in Android Studio and let Gradle sync dependencies.
 Configure Gemini API Key:
 Copy local.properties.example to local.properties in the project root and add your API key:
 
-Properties
+## Properties
 sdk.dir=C\:\\Users\\YOUR_USERNAME\\AppData\\Local\\Android\\Sdk
 GEMINI_API_KEY=your_gemini_api_key_here
-Build & Run:
+
+## Build & Run:
 Connect an Android device (API 24+) or start an emulator and click Run (Shift + F10).
 
-Project Structure
+## Project Structure
 AdCraftAI/
 ├── app/
 │   └── src/main/
@@ -102,21 +103,10 @@ AdCraftAI/
 ├── local.properties.example
 └── README.md
 
-Limitations & Future Work
+## Limitations & Future Work
 API Key Security: In this client-side prototype, the Gemini API key is injected via local.properties at build time; moving API calls behind a lightweight backend proxy is planned for production deployment.
 
 Cloud Sync: Adding optional cloud backup for Saved Vault drafts across multiple devices.
 
-Author
+## Author
 Ahsan Mahmood — Computer Science Project
-
-
----
-
-### Step 4: Screenshots aur README ko GitHub par Push karein
-Ab Android Studio ke **Terminal** mein yeh 3 commands ek ke baad ek chalayein:
-
-```bash
-git add docs/ README.md
-git commit -m "Docs: Add README and app screenshots"
-git push
