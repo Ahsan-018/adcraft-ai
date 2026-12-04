@@ -70,21 +70,26 @@
    ```bash
    git clone [https://github.com/Ahsan-018/adcraft-ai.git](https://github.com/Ahsan-018/adcraft-ai.git)
    cd adcraft-ai
+   ```
 
-Open in Android Studio:
-Open the project folder in Android Studio and let Gradle sync dependencies.
+2. **Open in Android Studio:**
+   Open the project folder in Android Studio and let Gradle sync dependencies.
 
-Configure Gemini API Key:
-Copy local.properties.example to local.properties in the project root and add your API key:
+3. **Configure Gemini API Key:**
+   Copy `local.properties.example` to `local.properties` in the project root and add your API key:
+   ```properties
+   sdk.dir=C\:\\Users\\YOUR_USERNAME\\AppData\\Local\\Android\\Sdk
+   GEMINI_API_KEY=your_gemini_api_key_here
+   ```
 
-## Properties
-sdk.dir=C\:\\Users\\YOUR_USERNAME\\AppData\\Local\\Android\\Sdk
-GEMINI_API_KEY=your_gemini_api_key_here
+4. **Build & Run:**
+   Connect an Android device (API 24+) or start an emulator and click **Run (`Shift + F10`)**.
 
-## Build & Run:
-Connect an Android device (API 24+) or start an emulator and click Run (Shift + F10).
+---
 
 ## Project Structure
+
+```text
 AdCraftAI/
 ├── app/
 │   └── src/main/
@@ -97,16 +102,22 @@ AdCraftAI/
 │       ├── res/                   # XML layouts, adaptive launcher icons, themes, drawables
 │       └── AndroidManifest.xml
 ├── docs/
-│   ├── logo.png
+│   ├── logo.svg
 │   └── screenshots/               # App UI previews for README
 ├── .gitignore
 ├── local.properties.example
 └── README.md
+```
+
+---
 
 ## Limitations & Future Work
-API Key Security: In this client-side prototype, the Gemini API key is injected via local.properties at build time; moving API calls behind a lightweight backend proxy is planned for production deployment.
 
-Cloud Sync: Adding optional cloud backup for Saved Vault drafts across multiple devices.
+- **API Key Security:** In this client-side prototype, the Gemini API key is injected via `local.properties` at build time; moving API calls behind a lightweight backend proxy is planned for production deployment.
+- **Cloud Sync:** Adding optional cloud backup for Saved Vault drafts across multiple devices.
+
+---
 
 ## Author
-Ahsan Mahmood — Computer Science Project
+
+**Ahsan Mahmood** — Computer Science Project
